@@ -1,0 +1,38 @@
+# Build artifacts
+Objects/
+Listings/
+
+# Keil uVision user-specific files
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.dep
+*.crf
+*.d
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.lst
+*.iex
+JLinkLog.txt
+JLinkSettings.ini
+
+# Debugger config (keep project-level, ignore user-specific)
+DebugConfig/*.ini
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
